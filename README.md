@@ -2,7 +2,7 @@
 
 # Hi, I'm Arjun 👋
 
-### Aspiring Software Developer · Full-Stack & Backend
+### Lead Developer at Lyptron · Full-Stack & Backend
 
 I’m transitioning from data analytics into software development and building end-to-end applications—from backend logic and databases to polished, real-world features.
 
@@ -16,6 +16,7 @@ I’m transitioning from data analytics into software development and building e
 
 ## 🚀 About Me
 
+- 💼 Lead Developer at [Lyptron](https://www.lyptron.com)
 - 🔭 Building full-stack and backend projects, including desktop apps, mobile backends, and multi-agent systems
 - 🌱 Bringing a Python, SQL, and data analytics foundation into deeper software engineering work
 - 🤝 Delivered client projects—including a Flutter app backend and a portfolio CMS—as part of small teams
